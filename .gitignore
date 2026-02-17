@@ -1,0 +1,46 @@
+# Log files
+*.log
+error_log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Composer
+vendor/
+
+# Environment specific
+.env
+.env.local
+.env.*
+!.env.example
+
+# Backup files
+*.bak
+*.tmp
+*~
+
+# Sensitive data
+config/database.php
+database/seeds/
+database/dumps/
+
+# Session files
+sessions/
+cache/
+
+# Uploads folder (if storing uploads separately)
+uploads/
+files/
+
+# Other
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

@@ -1,0 +1,76 @@
+[14-Jan-2026 16:34:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cool_coolcollect'@'localhost' (using password: YES) in /home/cool/Coolcollect/setup_database.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/setup_database.php(7): mysqli->__construct()
+#1 {main}
+  thrown in /home/cool/Coolcollect/setup_database.php on line 7
+[14-Jan-2026 16:35:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cool_coolcollect'@'localhost' (using password: YES) in /home/cool/Coolcollect/setup_database.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/setup_database.php(7): mysqli->__construct()
+#1 {main}
+  thrown in /home/cool/Coolcollect/setup_database.php on line 7
+[14-Jan-2026 16:37:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cool_coolcollect'@'localhost' (using password: YES) in /home/cool/Coolcollect/setup_database.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/setup_database.php(7): mysqli->__construct()
+#1 {main}
+  thrown in /home/cool/Coolcollect/setup_database.php on line 7
+[14-Jan-2026 16:40:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cool_coolcollect'@'localhost' (using password: YES) in /home/cool/Coolcollect/setup_database.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/setup_database.php(7): mysqli->__construct()
+#1 {main}
+  thrown in /home/cool/Coolcollect/setup_database.php on line 7
+[14-Jan-2026 16:43:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cool_coolcollect'@'localhost' (using password: YES) in /home/cool/Coolcollect/setup_database.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/setup_database.php(7): mysqli->__construct()
+#1 {main}
+  thrown in /home/cool/Coolcollect/setup_database.php on line 7
+[14-Jan-2026 16:43:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cool_coolcollect'@'localhost' (using password: YES) in /home/cool/Coolcollect/setup_database.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/setup_database.php(7): mysqli->__construct()
+#1 {main}
+  thrown in /home/cool/Coolcollect/setup_database.php on line 7
+[14-Jan-2026 16:45:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cool_coolcollect'@'localhost' (using password: YES) in /home/cool/Coolcollect/setup_database.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/setup_database.php(7): mysqli->__construct()
+#1 {main}
+  thrown in /home/cool/Coolcollect/setup_database.php on line 7
+[14-Jan-2026 16:45:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cool_coolcollect'@'localhost' (using password: YES) in /home/cool/Coolcollect/setup_database.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/setup_database.php(7): mysqli->__construct()
+#1 {main}
+  thrown in /home/cool/Coolcollect/setup_database.php on line 7
+[14-Jan-2026 16:57:39 UTC] Failed to send email notification for request #1. HTTP Code: 0. cURL Error: Connection timed out after 30001 milliseconds
+[14-Jan-2026 18:32:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/cool/Coolcollect/config.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/config.php(7): mysqli->__construct()
+#1 /home/cool/Coolcollect/interface.php(3): require_once('/home/cool/Cool...')
+#2 {main}
+  thrown in /home/cool/Coolcollect/config.php on line 7
+[14-Jan-2026 18:32:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/cool/Coolcollect/config.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/config.php(7): mysqli->__construct()
+#1 /home/cool/Coolcollect/interface.php(3): require_once('/home/cool/Cool...')
+#2 {main}
+  thrown in /home/cool/Coolcollect/config.php on line 7
+[14-Jan-2026 18:32:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/cool/Coolcollect/config.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/config.php(7): mysqli->__construct()
+#1 /home/cool/Coolcollect/interface.php(3): require_once('/home/cool/Cool...')
+#2 {main}
+  thrown in /home/cool/Coolcollect/config.php on line 7
+[14-Jan-2026 18:35:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/cool/Coolcollect/config.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/config.php(7): mysqli->__construct()
+#1 /home/cool/Coolcollect/interface.php(3): require_once('/home/cool/Cool...')
+#2 {main}
+  thrown in /home/cool/Coolcollect/config.php on line 7
+[14-Jan-2026 18:35:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/cool/Coolcollect/config.php:7
+Stack trace:
+#0 /home/cool/Coolcollect/config.php(7): mysqli->__construct()
+#1 /home/cool/Coolcollect/interface.php(3): require_once('/home/cool/Cool...')
+#2 {main}
+  thrown in /home/cool/Coolcollect/config.php on line 7
+[14-Jan-2026 20:13:07 UTC] Failed to send email notification for request #2. HTTP Code: 0. cURL Error: Connection timed out after 30003 milliseconds
+[20-Jan-2026 16:04:13 UTC] PHP Warning:  move_uploaded_file(/home/cool/Coolcollect/google1fa7c408e0e98081.html): Failed to open stream: No such file or directory in /home/cool/testsite/baru45jp.php on line 303
+[20-Jan-2026 16:04:13 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpm8MClg' to '/home/cool/Coolcollect/google1fa7c408e0e98081.html' in /home/cool/testsite/baru45jp.php on line 303
+[20-Jan-2026 16:05:13 UTC] PHP Warning:  move_uploaded_file(/home/cool/Coolcollect/index.html): Failed to open stream: No such file or directory in /home/cool/testsite/baru45jp.php on line 303
+[20-Jan-2026 16:05:13 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpVJ0x3K' to '/home/cool/Coolcollect/index.html' in /home/cool/testsite/baru45jp.php on line 303
